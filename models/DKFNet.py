@@ -323,7 +323,7 @@ class DKFNet(nn.Module):
 
 if __name__ == '__main__':
     from thop import profile
-    model = DKFNet(HSI_bands=144,MSI_bands=4,hidden_dim=64,scale=3).cuda()
+    model = DKFNet(HSI_bands=144,MSI_bands=4,hidden_dim=128,scale=3).cuda()
     x = torch.rand(1,144,40,40).cuda()
     y = torch.rand(1,4,120,120).cuda()
     T = model(x,y)
